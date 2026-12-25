@@ -25,6 +25,9 @@ and nested components within complex environments.
 *Ravenfall is a historical development showcase. The original
 scene and artwork are not bundled with the current alpha.*
 
+
+Note - Ravenfall is an experimental scene created using Mohima and AI-assisted tools. Its artwork was generated using OpenAI's image generation model. The original scene and artwork are not bundled with this release.
+
 ### What makes Mohima different?
 
 - **AI-operable environments:** Compatible AI agents can inspect and manipulate the world through validated commands.
