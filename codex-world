@@ -1,0 +1,22 @@
+#!/bin/sh
+set -eu
+project=$(CDPATH= cd -P "$(dirname "$0")" && pwd)
+# Keep the caller's Codex profile. Never use the temporary workspace profile.
+export CODEX_HOME="${CODEX_HOME:-$HOME/.codex}"
+case "$CODEX_HOME" in
+  "$project"|"$project"/*)
+    echo 'Use your existing Codex home outside the project. Check HOME and CODEX_HOME.' >&2
+    exit 1 ;;
+  /*) ;;
+  *) echo 'CODEX_HOME must be an absolute path.' >&2; exit 1 ;;
+esac
+cd "$project"
+cli=${CODEX_BIN:-codex}
+if [ -z "${CODEX_BIN:-}" ] && ! command -v "$cli" >/dev/null; then
+  for candidate in "$CODEX_HOME"/packages/standalone/releases/*/bin/codex "$HOME"/.codex/packages/standalone/releases/*/bin/codex; do
+    if [ -x "$candidate" ]; then cli=$candidate; break; fi
+  done
+fi
+exec "$cli" -c 'mcp_servers.world_studio.command="node"' \
+  -c 'mcp_servers.world_studio.args=["--experimental-strip-types","apps/web/operator.ts"]' \
+  -c "mcp_servers.world_studio.cwd=\"$PWD\"" "$@"

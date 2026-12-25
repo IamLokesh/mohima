@@ -1,0 +1,646 @@
+[
+  {
+    "id": "village.croft",
+    "name": "Village Croft",
+    "dimensions": [
+      4,
+      4,
+      5
+    ],
+    "materials": [
+      {
+        "id": "wood",
+        "type": "plain",
+        "color": "#684333"
+      },
+      {
+        "id": "stone",
+        "type": "plain",
+        "color": "#b8ae92"
+      },
+      {
+        "id": "roof",
+        "type": "plain",
+        "color": "#375557"
+      }
+    ],
+    "components": [
+      {
+        "id": "body",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "stone",
+        "position": [
+          0,
+          1.28,
+          0
+        ],
+        "scale": [
+          3.5,
+          2.56,
+          4.5
+        ]
+      },
+      {
+        "id": "door",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "wood",
+        "position": [
+          0,
+          1,
+          2.28
+        ],
+        "scale": [
+          1,
+          2,
+          0.12
+        ]
+      },
+      {
+        "id": "cap",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "roof",
+        "position": [
+          0,
+          2.64,
+          0
+        ],
+        "scale": [
+          4,
+          0.28,
+          5
+        ]
+      },
+      {
+        "id": "attic",
+        "geometry": {
+          "type": "cone"
+        },
+        "material": "wood",
+        "position": [
+          0,
+          3.36,
+          0
+        ],
+        "scale": [
+          3.05,
+          1.28,
+          4.05
+        ]
+      },
+      {
+        "id": "window-1",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "roof",
+        "position": [
+          -1.16,
+          1.52,
+          2.28
+        ],
+        "scale": [
+          0.62,
+          0.75,
+          0.1
+        ]
+      },
+      {
+        "id": "window1",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "roof",
+        "position": [
+          1.16,
+          1.52,
+          2.28
+        ],
+        "scale": [
+          0.62,
+          0.75,
+          0.1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "village.hall",
+    "name": "Village Hall",
+    "dimensions": [
+      6,
+      6,
+      6
+    ],
+    "materials": [
+      {
+        "id": "wood",
+        "type": "plain",
+        "color": "#684333"
+      },
+      {
+        "id": "stone",
+        "type": "plain",
+        "color": "#b8ae92"
+      },
+      {
+        "id": "roof",
+        "type": "plain",
+        "color": "#375557"
+      }
+    ],
+    "components": [
+      {
+        "id": "body",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "stone",
+        "position": [
+          0,
+          1.92,
+          0
+        ],
+        "scale": [
+          5.5,
+          3.84,
+          5.5
+        ]
+      },
+      {
+        "id": "door",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "wood",
+        "position": [
+          0,
+          1,
+          2.78
+        ],
+        "scale": [
+          1,
+          2,
+          0.12
+        ]
+      },
+      {
+        "id": "cap",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "roof",
+        "position": [
+          0,
+          3.96,
+          0
+        ],
+        "scale": [
+          6,
+          0.42000000000000004,
+          6
+        ]
+      },
+      {
+        "id": "attic",
+        "geometry": {
+          "type": "cone"
+        },
+        "material": "wood",
+        "position": [
+          0,
+          5.04,
+          0
+        ],
+        "scale": [
+          5.05,
+          1.92,
+          5.05
+        ]
+      },
+      {
+        "id": "window-1",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "roof",
+        "position": [
+          -1.7399999999999998,
+          2.2800000000000002,
+          2.78
+        ],
+        "scale": [
+          0.62,
+          0.75,
+          0.1
+        ]
+      },
+      {
+        "id": "window1",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "roof",
+        "position": [
+          1.7399999999999998,
+          2.2800000000000002,
+          2.78
+        ],
+        "scale": [
+          0.62,
+          0.75,
+          0.1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "village.gable",
+    "name": "Village Gable",
+    "dimensions": [
+      5,
+      5,
+      5
+    ],
+    "materials": [
+      {
+        "id": "wood",
+        "type": "plain",
+        "color": "#684333"
+      },
+      {
+        "id": "stone",
+        "type": "plain",
+        "color": "#b8ae92"
+      },
+      {
+        "id": "roof",
+        "type": "plain",
+        "color": "#375557"
+      }
+    ],
+    "components": [
+      {
+        "id": "body",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "stone",
+        "position": [
+          0,
+          1.6,
+          0
+        ],
+        "scale": [
+          4.5,
+          3.2,
+          4.5
+        ]
+      },
+      {
+        "id": "door",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "wood",
+        "position": [
+          0,
+          1,
+          2.28
+        ],
+        "scale": [
+          1,
+          2,
+          0.12
+        ]
+      },
+      {
+        "id": "cap",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "roof",
+        "position": [
+          0,
+          3.3000000000000003,
+          0
+        ],
+        "scale": [
+          5,
+          0.35000000000000003,
+          5
+        ]
+      },
+      {
+        "id": "attic",
+        "geometry": {
+          "type": "cone"
+        },
+        "material": "wood",
+        "position": [
+          0,
+          4.2,
+          0
+        ],
+        "scale": [
+          4.05,
+          1.6,
+          4.05
+        ]
+      },
+      {
+        "id": "window-1",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "roof",
+        "position": [
+          -1.45,
+          1.9,
+          2.28
+        ],
+        "scale": [
+          0.62,
+          0.75,
+          0.1
+        ]
+      },
+      {
+        "id": "window1",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "roof",
+        "position": [
+          1.45,
+          1.9,
+          2.28
+        ],
+        "scale": [
+          0.62,
+          0.75,
+          0.1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "village.pine",
+    "name": "Village Pine",
+    "dimensions": [
+      3,
+      6,
+      3
+    ],
+    "materials": [
+      {
+        "id": "wood",
+        "type": "plain",
+        "color": "#684333"
+      },
+      {
+        "id": "stone",
+        "type": "plain",
+        "color": "#b8ae92"
+      },
+      {
+        "id": "roof",
+        "type": "plain",
+        "color": "#375557"
+      }
+    ],
+    "components": [
+      {
+        "id": "bole",
+        "geometry": {
+          "type": "cylinder"
+        },
+        "material": "wood",
+        "position": [
+          0,
+          1.3,
+          0
+        ],
+        "scale": [
+          0.45,
+          2.6,
+          0.45
+        ]
+      },
+      {
+        "id": "crown",
+        "geometry": {
+          "type": "cone"
+        },
+        "material": "roof",
+        "position": [
+          0,
+          4,
+          0
+        ],
+        "scale": [
+          3,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "village.oak",
+    "name": "Village Oak",
+    "dimensions": [
+      3,
+      6,
+      3
+    ],
+    "materials": [
+      {
+        "id": "wood",
+        "type": "plain",
+        "color": "#684333"
+      },
+      {
+        "id": "stone",
+        "type": "plain",
+        "color": "#b8ae92"
+      },
+      {
+        "id": "roof",
+        "type": "plain",
+        "color": "#375557"
+      }
+    ],
+    "components": [
+      {
+        "id": "bole",
+        "geometry": {
+          "type": "cylinder"
+        },
+        "material": "wood",
+        "position": [
+          0,
+          1.3,
+          0
+        ],
+        "scale": [
+          0.45,
+          2.6,
+          0.45
+        ]
+      },
+      {
+        "id": "crown",
+        "geometry": {
+          "type": "sphere"
+        },
+        "material": "roof",
+        "position": [
+          0,
+          4,
+          0
+        ],
+        "scale": [
+          3,
+          4,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "village.market",
+    "name": "Village Market",
+    "dimensions": [
+      10,
+      3,
+      10
+    ],
+    "materials": [
+      {
+        "id": "wood",
+        "type": "plain",
+        "color": "#684333"
+      },
+      {
+        "id": "stone",
+        "type": "plain",
+        "color": "#b8ae92"
+      },
+      {
+        "id": "roof",
+        "type": "plain",
+        "color": "#375557"
+      }
+    ],
+    "components": [
+      {
+        "id": "base",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "stone",
+        "position": [
+          0,
+          0.1,
+          0
+        ],
+        "scale": [
+          10,
+          0.2,
+          10
+        ]
+      },
+      {
+        "id": "canopy",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "roof",
+        "position": [
+          0,
+          2.85,
+          0
+        ],
+        "scale": [
+          6,
+          0.3,
+          5
+        ]
+      },
+      {
+        "id": "post0",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "wood",
+        "position": [
+          2,
+          1.45,
+          2
+        ],
+        "scale": [
+          0.25,
+          2.5,
+          0.25
+        ]
+      },
+      {
+        "id": "post1",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "wood",
+        "position": [
+          2,
+          1.45,
+          -2
+        ],
+        "scale": [
+          0.25,
+          2.5,
+          0.25
+        ]
+      },
+      {
+        "id": "post2",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "wood",
+        "position": [
+          -2,
+          1.45,
+          2
+        ],
+        "scale": [
+          0.25,
+          2.5,
+          0.25
+        ]
+      },
+      {
+        "id": "post3",
+        "geometry": {
+          "type": "box"
+        },
+        "material": "wood",
+        "position": [
+          -2,
+          1.45,
+          -2
+        ],
+        "scale": [
+          0.25,
+          2.5,
+          0.25
+        ]
+      }
+    ]
+  }
+]

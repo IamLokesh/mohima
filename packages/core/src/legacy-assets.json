@@ -1,0 +1,85 @@
+[
+  {
+    "kind": "chair",
+    "tag": "dragon-throne",
+    "definition": {
+      "id": "twin-dragons",
+      "name": "Twin-Dragons",
+      "dimensions": [
+        1,
+        2,
+        1
+      ],
+      "materials": [
+        {
+          "id": "wood",
+          "type": "plain",
+          "color": "#684333"
+        },
+        {
+          "id": "stone",
+          "type": "plain",
+          "color": "#b8ae92"
+        },
+        {
+          "id": "roof",
+          "type": "plain",
+          "color": "#375557"
+        }
+      ],
+      "components": [
+        {
+          "id": "seat",
+          "geometry": {
+            "type": "box"
+          },
+          "material": "wood",
+          "position": [
+            0,
+            0.58,
+            0
+          ],
+          "scale": [
+            1,
+            0.16,
+            1
+          ]
+        },
+        {
+          "id": "back",
+          "geometry": {
+            "type": "box"
+          },
+          "material": "roof",
+          "position": [
+            0,
+            1.3,
+            -0.42
+          ],
+          "scale": [
+            1,
+            1.4,
+            0.16
+          ]
+        },
+        {
+          "id": "base",
+          "geometry": {
+            "type": "box"
+          },
+          "material": "stone",
+          "position": [
+            0,
+            0.25,
+            0
+          ],
+          "scale": [
+            0.65,
+            0.5,
+            0.65
+          ]
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,8 @@
+packages:
+  - apps/web
+  - packages/*
+
+minimumReleaseAge: 1440
+
+allowBuilds:
+  esbuild: false

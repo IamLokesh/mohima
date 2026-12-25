@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+*.local
+.env*
+.npmrc
+*.bundle
+*.log
+*.sqlite*
+*.db
+*.pem
+*.key
+.local-home/
+.aws/
+.codex/
+.agents/
+.cache/
