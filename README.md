@@ -1,8 +1,23 @@
 # Mohima
 
-**Public alpha candidate** · A local-first 3D world editor for developers and creators. Build a scene in the browser, direct edits through a Model Context Protocol (MCP) client, and export the result as a portable JSON document.
+**Give your imagination a world to live in.**
 
-The browser owns the live world. An external client can inspect it, request validated edits, and review rendered images. The editor does not require an AI service. A production build supports standalone editing without the development bridge.
+Mohima is an experimental, local-first 3D worldbuilding engine designed around conversational editing, procedural generation and persistent, structured worlds.
+
+Rather than requiring creators to master traditional 3D modelling workflows, Mohima allows compatible AI agents to operate a 3D environment through the Model Context Protocol (MCP).
+
+Every entity is individually addressable. Entire environments can be created, inspected, modified, exported and revisited without regenerating the world from scratch.
+
+### What makes Mohima different?
+
+- **AI-operable environments:** Compatible AI agents can inspect and manipulate the world through validated commands.
+- **Persistent object identity:** Stable UIDs allow precise, individual and group-level modifications.
+- **Data-driven geometry:** Reusable procedural assets are represented as structured data rather than application-specific rendering code.
+- **Visual feedback:** Vision-capable agents can inspect rendered scenes and refine their work.
+- **Portable worlds:** Environments can be exported as self-contained JSON documents.
+- **Local-first architecture:** No mandatory cloud backend, subscription or proprietary AI provider.
+
+Mohima is currently an experimental alpha and an exploration of more accessible approaches to 3D worldbuilding. It is not intended to replace mature professional modelling software.
 
 ## Quick start
 
