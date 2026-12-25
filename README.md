@@ -8,6 +8,23 @@ Rather than requiring creators to master traditional 3D modelling workflows, Moh
 
 Every entity is individually addressable. Entire environments can be created, inspected, modified, exported and revisited without regenerating the world from scratch.
 
+## Showcase — Ravenfall
+
+![Ravenfall Gothic throne hall](showcase/ravenfall-hall.png)
+
+### Granular World Editing
+
+Mohima allows AI operators to target individual entities
+and nested components within complex environments.
+
+| Component targeting | Component editing |
+| --- | --- |
+| ![Statue detail](showcase/statue-edit-01.png) | ![Sword hilt](showcase/statue-edit-02.png) |
+| ![Sword blade](showcase/statue-edit-03.png) | ![Individual floor tile](showcase/floor-tile.png) |
+
+*Ravenfall is a historical development showcase. The original
+scene and artwork are not bundled with the current alpha.*
+
 ### What makes Mohima different?
 
 - **AI-operable environments:** Compatible AI agents can inspect and manipulate the world through validated commands.
