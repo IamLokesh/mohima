@@ -22,11 +22,8 @@ and nested components within complex environments.
 | ![Statue detail](showcase/statue-edit-01.png) | ![Sword hilt](showcase/statue-edit-02.png) |
 | ![Sword blade](showcase/statue-edit-03.png) | ![Individual floor tile](showcase/floor-tile.png) |
 
-*Ravenfall is a historical development showcase. The original
-scene and artwork are not bundled with the current alpha.*
 
-
-Note - Ravenfall is an experimental scene created using Mohima and AI-assisted tools. Its artwork was generated using OpenAI's image generation model. The original scene and artwork are not bundled with this release.
+*Ravenfall is an experimental development showcase created using Mohima and AI-assisted tools, featuring artwork generated using OpenAI's image generation model. The original scene and artwork are not bundled with the current alpha
 
 ### What makes Mohima different?
 
